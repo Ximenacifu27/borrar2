@@ -1,0 +1,17 @@
+Velocida de viento: 
+ max:3910.00 
+ media:1955.00 
+ min:0.00 
+Tension: 
+ max:13.10 
+ media:8.68 
+ min:4.60 
+Corriente: 
+ max:318.20 
+ media:246.76 
+ min:28.10 
+Potencia: 
+ max:4060.16 
+ media:2147.78 
+ min:205.20 
+Energia:4.43 
